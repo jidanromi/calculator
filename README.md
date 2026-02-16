@@ -50,7 +50,7 @@ Cara Menggunakan
 git clone https://github.com/USERNAME/calculator-app.git
 ```
 
-2. Buka file `calculator.html` di browser Anda
+2. Buka file `index.html` di browser Anda
 
 3. Aplikasi siap digunakan!
 
@@ -58,7 +58,7 @@ Struktur File
 
 ```
 calculator-app/
-├── calculator.html    # File HTML utama
+├── index.html         # File HTML utama
 ├── calculator.css     # Styling dan tema
 ├── calculator.js      # Logika kalkulator
 └── README.md         # Dokumentasi
